@@ -1,0 +1,6 @@
+[
+  {"city": "Nagpur", "latitude": 21.1458, "longitude": 79.0882, "timezone": "Asia/Kolkata"},
+  {"city": "Pune", "latitude": 18.5204, "longitude": 73.8567, "timezone": "Asia/Kolkata"},
+  {"city": "Mumbai", "latitude": 19.0760, "longitude": 72.8777, "timezone": "Asia/Kolkata"},
+  {"city": "Nashik", "latitude": 19.9975, "longitude": 73.7898, "timezone": "Asia/Kolkata"}
+]
